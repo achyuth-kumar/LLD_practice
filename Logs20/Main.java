@@ -8,6 +8,6 @@ public class Main {
 
         logService=new LogServiceImpl(new InfoLogServiceImpl());
         logService.log("Please create new column");
-        
+
     }
 }
