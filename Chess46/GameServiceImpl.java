@@ -57,8 +57,8 @@ public class GameServiceImpl implements Game{
         Cell from=new Cell(startX,startY);
         Cell to=new Cell(endX,endY);
         if(piece.validateMove(board,from,to)) {
-            board[startX][startY].setPiece(piece);
-            board[endX][endY].setPiece(null);
+            board[startX][startY].setPiece(null);
+            board[endX][endY].setPiece(piece);
         }
         else {
             System.out.println("Invalid Move");
