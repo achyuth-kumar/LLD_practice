@@ -4,7 +4,7 @@ public class ExtraMushroom extends TopDecorator{
     }
 
     @Override
-    public Integer cost() {     
+    public Integer cost() {
         return basePizza.cost()+15;
     }
 }
